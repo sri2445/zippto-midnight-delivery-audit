@@ -26,7 +26,7 @@
 
 ---
 
-https://github.com/sri2445/zippto-midnight-delivery-audit/blob/a8c76a1c24af6164e037ea74ca090eed5cbb8e97/Analysis_pic.png
+![image alt](https://github.com/sri2445/zippto-midnight-delivery-audit/blob/a8c76a1c24af6164e037ea74ca090eed5cbb8e97/Analysis_pic.png)
 
 ## Repository Structure
 
